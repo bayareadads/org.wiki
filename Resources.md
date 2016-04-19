@@ -5,7 +5,7 @@ _Doctors, Doulas, Diapers, and More_
 ## Doctors
 
 ### OB/Gyn
-- [Dr. Kyok Peña Robles](http://www.onemedical.com/sf/physicians/kyoko-pena-robles/) (One Medical)
+- [Dr. Kyoko Peña-Robles](http://www.onemedical.com/sf/physicians/kyoko-pena-robles/) (One Medical)
 
 ### Pediatricians
 - [Dr. Huang](https://www.ucsfbenioffchildrens.org/john.huang) (UCSF Mission Bay)
