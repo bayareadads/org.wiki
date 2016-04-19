@@ -1,1 +1,15 @@
 # Doctors, Doulas, Diapers, and More
+
+## Doctors
+
+### OB/Gyn
+- [Dr. Kyok Peña Robles](http://www.onemedical.com/sf/physicians/kyoko-pena-robles/) (One Medical)
+
+### Pediatricians
+- [Dr. Huang](https://www.ucsfbenioffchildrens.org/john.huang) (UCSF Mission Bay)
+
+## Doulas
+- [SF Doula Collective](http://www.sanfranciscodoulacollective.com/): Highly recommended by [@jm3](http://twitter.com/jm3)
+
+### Chiropractic (too much baby lifting)
+- [Dr. Rob Privratsky](http://www.brannanstchiro.com/) (SOMA)
