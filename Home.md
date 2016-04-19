@@ -1,6 +1,6 @@
 ## Welcome, Bay Area Dad!
 
-Here is a growing collection of resources for dads new and old, grouped by where you region:
+Here is a growing collection of resources for dads new and old, grouped by region:
 * [San Francisco](/bayareadads/org/wiki/Resources:SF)
 * the [East Bay](/bayareadads/org/wiki/Resources:SF)
 * [South Bay / Peninsula](/bayareadads/org/wiki/Resources:SouthBay)
