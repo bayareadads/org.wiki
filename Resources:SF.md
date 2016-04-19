@@ -15,6 +15,7 @@ _Doctors, Doulas, Diapers, and More_
 
 ## Diapers, Classes, Baby Gear
 - [Natural Resources](http://www.naturalresources-sf.com/) (SF: Mission)
+- [UCSF prenatal classes](http://whrc.ucsf.edu/whrc/gex/classes.html) (recommended)
 
 ## Babysitters, Day-Care
 - 
