@@ -1,8 +1,6 @@
 # Resources in San Francisco
 _Doctors, Doulas, Diapers, and More_
 
-## Doctors
-
 ### OB/Gyn
 - [Dr. Kyoko Peña-Robles](http://www.onemedical.com/sf/physicians/kyoko-pena-robles/) (SF, One Medical)
 
@@ -15,6 +13,8 @@ _Doctors, Doulas, Diapers, and More_
 ### Chiropractic (too much baby lifting)
 - [Dr. Rob Privratsky](http://www.brannanstchiro.com/) (SF, SOMA)
 
-
-## Classes, Baby Gear
+## Diapers, Classes, Baby Gear
 - [Natural Resources](http://www.naturalresources-sf.com/) (SF: Mission)
+
+## Babysitters, Day-Care
+- 
