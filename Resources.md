@@ -1,4 +1,6 @@
-# Doctors, Doulas, Diapers, and More
+# Resources
+
+_Doctors, Doulas, Diapers, and More_
 
 ## Doctors
 
