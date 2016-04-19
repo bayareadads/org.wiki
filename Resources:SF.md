@@ -1,5 +1,4 @@
-# Resources
-
+# Resources in San Francisco
 _Doctors, Doulas, Diapers, and More_
 
 ## Doctors
