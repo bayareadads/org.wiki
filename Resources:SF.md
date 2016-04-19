@@ -13,7 +13,7 @@ _Doctors, Doulas, Diapers, and More_
 ### Chiropractic (too much baby lifting)
 - [Dr. Rob Privratsky](http://www.brannanstchiro.com/) (SF, SOMA)
 
-## Diapers, Classes, Baby Gear
+## Classes
 - [Natural Resources](http://www.naturalresources-sf.com/) (SF: Mission)
 - [UCSF prenatal classes](http://whrc.ucsf.edu/whrc/gex/classes.html) (recommended)
 
