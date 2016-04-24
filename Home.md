@@ -1,4 +1,4 @@
-## Welcome, Bay Area Dad!
+## Welcome, Bay Area Dads to the new wiki
 
 Here is a growing collection of resources for dads new and old, grouped by region:
 * [San Francisco](/bayareadads/org/wiki/Resources:SF)
