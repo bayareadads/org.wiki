@@ -1,10 +1,10 @@
 ## Online Dad-Related Resources
 
-- *YouTube channels*:
+- **YouTube channels**:
   - TBD
-- *Twitter feeds*:
+- **Twitter feeds**:
   - TBD
-- *Tumblr blogs*:
+- **Tumblr blogs**:
   - TBD
-- *Medium*:
+- **Medium**:
   - TBD
