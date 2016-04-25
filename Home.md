@@ -2,11 +2,11 @@
 
 Here is a growing collection of resources for dads new and old, grouped by region:
 
-[![slack](http://bayareadads.s3.amazonaws.com/slack.jpg?1)](https://bayareadads.slack.com/) 
-[![sf](http://bayareadads.s3.amazonaws.com/sf.jpg?)](/bayareadads/org/wiki/Resources:SF) 
-![northbay](http://bayareadads.s3.amazonaws.com/northbay.jpg?) 
-[![eastbay](http://bayareadads.s3.amazonaws.com/eastbay.jpg?)](/bayareadads/org/wiki/Resources:EastBay) 
-[![peninsula](http://bayareadads.s3.amazonaws.com/peninsula.jpg?)](/bayareadads/org/wiki/Resources:SouthBay) 
+[![slack](http://bayareadads.s3.amazonaws.com/small/slack.jpg?)](https://bayareadads.slack.com/) 
+[![sf](http://bayareadads.s3.amazonaws.com/small/sf.jpg?)](/bayareadads/org/wiki/Resources:SF) 
+![northbay](http://bayareadads.s3.amazonaws.com/small/northbay.jpg?) 
+[![eastbay](http://bayareadads.s3.amazonaws.com/small/eastbay.jpg?)](/bayareadads/org/wiki/Resources:EastBay) 
+[![peninsula](http://bayareadads.s3.amazonaws.com/small/peninsula.jpg?)](/bayareadads/org/wiki/Resources:SouthBay) 
 
 _See something missing? Add it by clicking **Edit**! (Confused about editing? Watch this [10 minute screencast](https://www.youtube.com/watch?v=YkPkSybeCeA))_
 
