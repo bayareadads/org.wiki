@@ -1,8 +1,10 @@
 # Resources in the South Bay / Peninsula
-_Doctors, Doulas, Diapers, Day-Care, and More_
+
+## Yo, you're one of the first people here, and we'd love your help making this page better for dads.
+
+Have something to add? Add it! Confused about editing? [Get schooled on wiki editing](https://www.youtube.com/watch?v=YkPkSybeCeA).
 
 ## Doctors
-- [Dr's Name Here](http://link.to.doctor) (location here)
 - [Dr's Name Here](http://link.to.doctor) (location here)
 
 ## Doulas
