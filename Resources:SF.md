@@ -1,5 +1,12 @@
 # Resources in San Francisco
-_Doctors, Doulas, Diapers, and More_
+
+## Parks + Playgrounds
+- Eureka Valley playground
+- [Julius Kahn Playground](http://sfrecpark.org/destination/julius-kahn-playground/)
+- Dolores Park
+- [Potrero del Sol](http://sfrecpark.org/destination/potrero-del-sol/) - skatepark and home to [Phono del Sol](http://www.phonodelsol.com)
+
+## Doctors, Doulas, Diapers, and More
 
 ### OB/Gyn
 - [Dr. Kyoko Peña-Robles](http://www.onemedical.com/sf/physicians/kyoko-pena-robles/) (SF, One Medical)
