@@ -1,5 +1,7 @@
 # Resources in San Francisco
 
+_Have something to add? Add it! Confused about editing? [Get schooled on wiki editing](https://www.youtube.com/watch?v=YkPkSybeCeA)._
+
 ## Parks + Playgrounds
 _click for hours, address, parking, etc._
 - [Eureka Valley playground](http://sfrecpark.org/destination/eureka-valley-rec-center/)
