@@ -1,10 +1,12 @@
 # Resources in San Francisco
 
 ## Parks + Playgrounds
-- Eureka Valley playground
+_click for hours, address, parking, etc._
+- [Eureka Valley playground](http://sfrecpark.org/destination/eureka-valley-rec-center/)
 - [Julius Kahn Playground](http://sfrecpark.org/destination/julius-kahn-playground/)
-- Dolores Park
+- [Dolores Park](http://sfrecpark.org/destination/mission-dolores-park/) - the classic monster SF park. very busy
 - [Potrero del Sol](http://sfrecpark.org/destination/potrero-del-sol/) - skatepark and home to [Phono del Sol](http://www.phonodelsol.com)
+- plus [SF Parks + Rec](https://sfreconline.org/Start/Start.asp) has an amazing list of camps + activities
 
 ## Doctors, Doulas, Diapers, and More
 
