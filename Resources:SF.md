@@ -13,6 +13,9 @@ _click for hours, address, parking, etc._
 - [Presidio Heights playground](http://sfrecpark.org/destination/presidio-heights-playground/) - small but cool
 - plus [SF Parks + Rec](https://sfreconline.org/Start/Start.asp) has an amazing list of camps + activities
 
+## Crafts + Classes
+- [Randall Museum](https://www.randallmuseum.org/)
+
 ## Doctors, Doulas, Diapers, and More
 
 ### OB/Gyn
