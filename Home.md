@@ -8,6 +8,6 @@ Here is a growing collection of resources for dads new and old, grouped by regio
 [![eastbay](http://bayareadads.s3.amazonaws.com/small/eastbay.jpg?1)](/bayareadads/org/wiki/Resources:EastBay) 
 [![peninsula](http://bayareadads.s3.amazonaws.com/small/peninsula.jpg?1)](/bayareadads/org/wiki/Resources:SouthBay) 
 
-_See something missing? Add it by clicking **Edit**! (Confused about editing? Watch this [10 minute screencast](https://www.youtube.com/watch?v=YkPkSybeCeA))_
+_See something missing? Want to help edit? Send @jm3 and tell me your GitHub username, and I'll give you permission to edit! (Confused about editing? Watch this [10 minute screencast](https://www.youtube.com/watch?v=YkPkSybeCeA))_
 
 Confused? Read the [Frequently Asked Questions](https://github.com/bayareadads/org/#faq-frequently-asked-questions).
