@@ -5,13 +5,13 @@
 Have something to add? Add it! Confused about editing? [Get schooled on wiki editing](https://www.youtube.com/watch?v=YkPkSybeCeA).
 
 ## Doctors
-- [Dr's Name Here](http://link.to.doctor) (location here)
+- [Dr. Qing Dong](http://www.soundpediatrics.com/) (333 Gellert Blvd #229, Daly City, CA 94015)
 
 ## Doulas
 - [Doula's Name Here](http://link.to.doula) (location here)
 
 ## Diapers, Supplies, etc.
-- [Store's Name Here](http://link.to.store) (location here)
+- [Walgreens Pacifica](http://www.walgreens.com/locator/experienceb/walgreens-520+palmetto+ave-pacifica-ca-94044/id=11261) (Palmetto Drive)
 
 ## Day-Care, Babysitters
 - [Babysitter's Name Here](http://link.to.whatever) (location here)
