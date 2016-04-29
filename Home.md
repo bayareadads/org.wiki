@@ -11,3 +11,7 @@ Here is a growing collection of resources for dads new and old, grouped by regio
 _See something missing? Want to help edit? Send **@jm3** a Slack message and tell me your GitHub username, and I'll give you permission to edit! (Confused about editing? Watch this [10 minute screencast](https://www.youtube.com/watch?v=YkPkSybeCeA))_
 
 Confused? Read the [Frequently Asked Questions](https://github.com/bayareadads/org/#faq-frequently-asked-questions).
+
+### Newborns
+
+- [list of gear for new dads](http://toolsandtoys.net/guides/essential-gear-for-new-or-expecting-parents/), via @nall
