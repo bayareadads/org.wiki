@@ -1,6 +1,6 @@
 # Resources in the East Bay
 
-## Parks and Playgrounds
+## Parks and Playspaces
 - [Fairyland](http://fairyland.org/) - Oakland
 - [Lawrence Hall of Science](http://www.lawrencehallofscience.org/) - Berkeley. great for a rainy day
 
