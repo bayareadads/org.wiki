@@ -1,3 +1,3 @@
-# Activity Spaces
+## Activity Spaces
 
 - [Bay Area Discovery Museum](http://bayareadiscoverymuseum.org/)
