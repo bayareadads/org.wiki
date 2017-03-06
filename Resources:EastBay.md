@@ -1,7 +1,7 @@
 # Resources in the East Bay
 
 ## Parks and Playgrounds
-- the [Lawrence Hall of Science](http://www.lawrencehallofscience.org/) - Berkeley
+- the [Lawrence Hall of Science](http://www.lawrencehallofscience.org/) - Berkeley. great for a rainy day
 
 _Doctors, Doulas, Diapers, and More_
 
