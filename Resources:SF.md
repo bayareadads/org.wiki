@@ -21,6 +21,9 @@ _click for hours, address, parking, etc._
 - [Randall Museum](https://www.randallmuseum.org/)
 
 ## Doctors, Doulas, Diapers, and More
+- [Google Shopping Express](https://www.google.com/express/)
+- [CostCo](https://www.costco.com/business) delivers!
+- [Instacart](https://www.instacart.com/) - groceries in an hour or less
 
 ### OB/Gyn
 - [Dr. Kyoko Peña-Robles](http://www.onemedical.com/sf/physicians/kyoko-pena-robles/) (SF, One Medical)
