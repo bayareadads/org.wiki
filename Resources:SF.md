@@ -11,7 +11,7 @@ _click for hours, address, parking, etc._
 - [Eureka Valley playground](http://sfrecpark.org/destination/eureka-valley-rec-center/) - the Castro
 - [Julius Kahn Playground](http://sfrecpark.org/destination/julius-kahn-playground/) - Presidio
 - [Dolores Park](http://sfrecpark.org/destination/mission-dolores-park/) - the classic Mission-Dolores monster SF park. very busy on weekends
-- [Potrero del Sol](http://sfrecpark.org/destination/potrero-del-sol/) - skatepark and home to [Phono del Sol](http://www.phonodelsol.com)
+- [Potrero del Sol](http://sfrecpark.org/destination/potrero-del-sol/) - skatepark (and home to [Phono del Sol](http://www.phonodelsol.com) Music & Food Festival)
 - [Lafayette Park](http://sfrecpark.org/destination/lafayette-park/) - Pacific Heights, beautiful views
 - [Koret’s Children’s Quarter](https://goldengatepark.com/childrens-playground.html) - largest of 3(!) playgrounds in Golden Gate Park; one of the oldest, biggest, and best playgrounds in SF.
 - [Presidio Heights playground](http://sfrecpark.org/destination/presidio-heights-playground/) - small but cool
