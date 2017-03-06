@@ -4,6 +4,9 @@ _Have something to add? Add it! Confused about editing? [Get schooled on wiki ed
 
 ## Parks + Playgrounds
 _click for hours, address, parking, etc._
+- [Cal. Academy of Science](http://www.calacademy.org/) - Golden Gate Park
+- [Children’s Creativity Museum](https://creativity.org/) at Yerba Buena - SOMA
+- [Exploratorium](https://www.exploratorium.edu/) - Embarcadero
 - [Eureka Valley playground](http://sfrecpark.org/destination/eureka-valley-rec-center/)
 - [Julius Kahn Playground](http://sfrecpark.org/destination/julius-kahn-playground/)
 - [Dolores Park](http://sfrecpark.org/destination/mission-dolores-park/) - the classic Mission-Dolores monster SF park. very busy on weekends
