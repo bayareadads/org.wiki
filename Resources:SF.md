@@ -9,7 +9,7 @@ _click for hours, address, parking, etc._
 - [Exploratorium](https://www.exploratorium.edu/) - Embarcadero
 - [Play Haven](http://www.playhavensf.com/space/) - Parkside / Twin Peaks
 - [Eureka Valley playground](http://sfrecpark.org/destination/eureka-valley-rec-center/) - the Castro
-- [Julius Kahn Playground](http://sfrecpark.org/destination/julius-kahn-playground/)
+- [Julius Kahn Playground](http://sfrecpark.org/destination/julius-kahn-playground/) - Presidio
 - [Dolores Park](http://sfrecpark.org/destination/mission-dolores-park/) - the classic Mission-Dolores monster SF park. very busy on weekends
 - [Potrero del Sol](http://sfrecpark.org/destination/potrero-del-sol/) - skatepark and home to [Phono del Sol](http://www.phonodelsol.com)
 - [Lafayette Park](http://sfrecpark.org/destination/lafayette-park/) - Pacific Heights, beautiful views
