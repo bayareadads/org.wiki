@@ -1,3 +1,3 @@
 ## Activity Spaces
 
-- [Bay Area Discovery Museum](http://bayareadiscoverymuseum.org/)
+- [Bay Area Discovery Museum](http://bayareadiscoverymuseum.org/) - Sausalito
