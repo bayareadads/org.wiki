@@ -32,7 +32,7 @@ _click for hours, address, parking, etc._
 - [Dr. Huang](https://www.ucsfbenioffchildrens.org/john.huang) (UCSF Mission Bay)
 
 ## Doulas
-- [SF Doula Collective](http://www.sanfranciscodoulacollective.com/): Highly recommended by [@jm3](http://twitter.com/jm3)
+- [SF Doula Collective](http://www.sanfranciscodoulacollective.com/): Highly recommended from multiple sources
 
 ### Chiropractic (too much baby lifting)
 - [Dr. Rob Privratsky](http://www.brannanstchiro.com/) (SF, SOMA)
