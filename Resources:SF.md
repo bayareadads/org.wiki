@@ -21,17 +21,15 @@ _click for hours, address, parking, etc._
 - [Randall Museum](https://www.randallmuseum.org/)
 
 ## Doctors, Doulas, Diapers, and More
-- [Google Shopping Express](https://www.google.com/express/)
-- [CostCo](https://www.costco.com/business) delivers!
-- [Instacart](https://www.instacart.com/) - groceries in an hour or less
 
 ### OB/Gyn
 - [Dr. Kyoko Peña-Robles](http://www.onemedical.com/sf/physicians/kyoko-pena-robles/) (SF, One Medical)
 
-### Pediatricians
+### Docs / Pediatricians
 - [Dr. Huang](https://www.ucsfbenioffchildrens.org/john.huang) (UCSF Mission Bay)
+- [One Medical](http://www.onemedical.com/sf/membership/) - city-wide, subscription-based on demand medical care
 
-## Doulas
+### Doulas
 - [SF Doula Collective](http://www.sanfranciscodoulacollective.com/): Highly recommended from multiple sources
 
 ### Chiropractic (too much baby lifting)
@@ -40,6 +38,11 @@ _click for hours, address, parking, etc._
 ## Classes
 - [Natural Resources](http://www.naturalresources-sf.com/) (SF: Mission)
 - [UCSF prenatal classes](http://whrc.ucsf.edu/whrc/gex/classes.html) (recommended)
+
+## Meals + Supplies
+- [Google Shopping Express](https://www.google.com/express/)
+- [CostCo](https://www.costco.com/business) delivers!
+- [Instacart](https://www.instacart.com/) - groceries in an hour or less
 
 ## Babysitters, Day-Care
 - [UrbanSitter](https://www.urbansitter.com/)
