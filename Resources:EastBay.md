@@ -3,6 +3,7 @@
 ## Parks and Playspaces
 - [Fairyland](http://fairyland.org/) - Oakland
 - [Lawrence Hall of Science](http://www.lawrencehallofscience.org/) - Berkeley. great for a rainy day
+- [Tilden's Little Farm](http://www.ebparks.org/parks/tilden/tna) ([flyer](http://www.ebparks.org/Assets/_Nav_Categories/Parks/Tilden/Tilden+Little+Farm.pdf)) - Berkeley, free admission, free parking (can be hard to find a spot after 10:30), great for the kids to meet farm animals.  Bring lettuce to feed them (only lettuce & celery allowed).
 
 _Doctors, Doulas, Diapers, and More_
 
