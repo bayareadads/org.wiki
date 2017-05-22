@@ -2,12 +2,11 @@
 
 _Have something to add? Add it! Confused about editing? [Get schooled on wiki editing](https://www.youtube.com/watch?v=YkPkSybeCeA)._
 
-## Parks, Playgrounds, and Playspaces
+## Parks, Playgrounds, Exploration
 _click for hours, address, parking, etc._
 - [Cal. Academy of Science](http://www.calacademy.org/) - Golden Gate Park
 - [Children’s Creativity Museum](https://creativity.org/) at Yerba Buena - SOMA
 - [Exploratorium](https://www.exploratorium.edu/) - Embarcadero
-- [Play Haven](http://www.playhavensf.com/space/) - Parkside / Twin Peaks
 - [Eureka Valley playground](http://sfrecpark.org/destination/eureka-valley-rec-center/) - the Castro
 - [Julius Kahn Playground](http://sfrecpark.org/destination/julius-kahn-playground/) - Presidio
 - [Dolores Park](http://sfrecpark.org/destination/mission-dolores-park/) - the classic Mission-Dolores monster SF park. very busy on weekends
@@ -17,6 +16,11 @@ _click for hours, address, parking, etc._
 - [Presidio Heights playground](http://sfrecpark.org/destination/presidio-heights-playground/) - small but cool
 - [Randall Museum](https://www.randallmuseum.org/) - crafts + classes
 - plus [SF Parks + Rec](https://sfreconline.org/Start/Start.asp) has an amazing list of camps + activities
+
+## Play Spaces
+- [Play Haven](http://www.playhavensf.com/space/) - Parkside / Twin Peaks
+- [Peekadoodle](http://www.peekadoodle.com/) - Ghirardelli Sq
+- [Recess](https://www.recessurbanrecreation.com/) - Potrero Hills
 
 ## Doctors, Doulas, Diapers, and More
 
