@@ -1,6 +1,6 @@
 # Resources in the South Bay / Peninsula
 
-## Yo, you're one of the first people here, and we'd love your help making this page better for dads.
+_Yo, you're one of the first people here, and we'd love your help making this page better for dads._
 
 Have something to add? Add it! Confused about editing? [Get schooled on wiki editing](https://www.youtube.com/watch?v=YkPkSybeCeA).
 
