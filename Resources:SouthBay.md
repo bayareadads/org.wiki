@@ -3,6 +3,7 @@
 _Yo, you're one of the first people here, and we'd love your help making this page better for dads. Have something to add? Add it! Confused about editing? [Get schooled on wiki editing](https://www.youtube.com/watch?v=YkPkSybeCeA)._
 
 ## Exploration + Science
+- the [Computer History Museum](http://www.computerhistory.org/) in Mountainview
 - [CuriOdyssey](http://curiodyssey.org/visit/hours-admission/) in San Mateo
 - [Hiller Aviation Museum](http://www.hiller.org/) - San Carlos
 - [Pumpkin Patches](http://redtri.com/san-francisco/pumpkin-patches-in-the-bay-area/slide/1) (seasonal, obvs) 
