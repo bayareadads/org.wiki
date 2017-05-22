@@ -4,6 +4,9 @@
 
 Have something to add? Add it! Confused about editing? [Get schooled on wiki editing](https://www.youtube.com/watch?v=YkPkSybeCeA).
 
+## Exploration + Science
+- [CuriOdyssey](http://curiodyssey.org/visit/hours-admission/)
+
 ## Doctors
 - [Dr. Toby Hayes](http://ped-associates.com) (6475 Camden Ave, Ste 107, San Jose, CA 95120) [Yelp](http://www.yelp.com/biz/toby-hays-md-san-jose)
 - [Dr. Qing Dong](http://www.soundpediatrics.com/) (333 Gellert Blvd #229, Daly City, CA 94015)
