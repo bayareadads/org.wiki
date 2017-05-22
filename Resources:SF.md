@@ -20,6 +20,7 @@ _click for hours, address, parking, etc._
 ## Play Spaces
 - [Play Haven](http://www.playhavensf.com/space/) - Parkside / Twin Peaks
 - [Peekadoodle](http://www.peekadoodle.com/) - Ghirardelli Sq
+- [Peekaboo Factory](https://peekaboofactory.com/) - West Portal
 - [Recess](https://www.recessurbanrecreation.com/) - Potrero Hills
 
 ## Doctors, Doulas, Diapers, and More
