@@ -1,8 +1,6 @@
 # Resources in the South Bay / Peninsula
 
-_Yo, you're one of the first people here, and we'd love your help making this page better for dads._
-
-Have something to add? Add it! Confused about editing? [Get schooled on wiki editing](https://www.youtube.com/watch?v=YkPkSybeCeA).
+_Yo, you're one of the first people here, and we'd love your help making this page better for dads. Have something to add? Add it! Confused about editing? [Get schooled on wiki editing](https://www.youtube.com/watch?v=YkPkSybeCeA)._
 
 ## Exploration + Science
 - [CuriOdyssey](http://curiodyssey.org/visit/hours-admission/) in San Mateo
