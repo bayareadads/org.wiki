@@ -5,7 +5,9 @@
 Have something to add? Add it! Confused about editing? [Get schooled on wiki editing](https://www.youtube.com/watch?v=YkPkSybeCeA).
 
 ## Exploration + Science
-- [CuriOdyssey](http://curiodyssey.org/visit/hours-admission/)
+- [CuriOdyssey](http://curiodyssey.org/visit/hours-admission/) in San Mateo
+- [Hiller Aviation Museum](http://www.hiller.org/) - San Carlos
+- [Pumpkin Patches](http://redtri.com/san-francisco/pumpkin-patches-in-the-bay-area/slide/1) (seasonal, obvs) 
 
 ## Doctors
 - [Dr. Toby Hayes](http://ped-associates.com) (6475 Camden Ave, Ste 107, San Jose, CA 95120) [Yelp](http://www.yelp.com/biz/toby-hays-md-san-jose)
