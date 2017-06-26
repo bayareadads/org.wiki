@@ -15,6 +15,7 @@ Confused? Read the [Frequently Asked Questions](https://github.com/bayareadads/o
 ### Newborns
 
 - [list of gear for new dads](http://toolsandtoys.net/guides/essential-gear-for-new-or-expecting-parents/)
+- from a mom's POV: https://medium.com/@yayfiona/baby-stuff-16770072f45c
 
 ### Tots
 - [pass-through headphones](http://www.amazon.com/gp/product/B00Q3I68T0)
