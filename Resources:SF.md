@@ -44,7 +44,7 @@ _click for hours, address, parking, etc._
 
 ## Meals + Supplies
 - [Google Shopping Express](https://www.google.com/express/)
-- [CostCo](https://www.costco.com/business) delivers!
+- [Costco](https://www.costco.com/business) delivers!
 - [Instacart](https://www.instacart.com/) - groceries in an hour or less
 
 ## Babysitters, Day-Care
