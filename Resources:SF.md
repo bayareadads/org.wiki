@@ -15,7 +15,7 @@ _click for hours, address, parking, etc._
 - [Koret’s Children’s Quarter](https://goldengatepark.com/childrens-playground.html) - largest of 3(!) playgrounds in Golden Gate Park; one of the oldest, biggest, and best playgrounds in SF.
 - [Presidio Heights playground](http://sfrecpark.org/destination/presidio-heights-playground/) - small but cool
 - [Randall Museum](https://www.randallmuseum.org/) craft classes - The Mission (under renovation)
-- [Mountain Lake Park Playground](https://sfrecpark.org/project/mountain-lake-park/)
+- [Mountain Lake Park Playground](https://sfrecpark.org/project/mountain-lake-park/) - Inner Richmond / Lake Street / Presidio
 - [Bay Area Discovery Museum](https://bayareadiscoverymuseum.org) - technically outside of SF but close enough
 - plus [SF Parks + Rec](https://sfreconline.org/Start/Start.asp) has an amazing list of camps + activities
 
@@ -23,7 +23,7 @@ _click for hours, address, parking, etc._
 - [Play Haven](http://www.playhavensf.com/space/) - Parkside / Twin Peaks
 - [Peekadoodle](http://www.peekadoodle.com/) - Ghirardelli Sq
 - [Peekaboo Factory](https://peekaboofactory.com/) - West Portal
-- [Recess](https://www.recessurbanrecreation.com/) - Potrero Hills
+- [Recess](https://www.recessurbanrecreation.com/) - Outer Sunset
 
 ## Doctors, Doulas, Diapers, and More
 
