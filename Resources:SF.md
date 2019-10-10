@@ -15,6 +15,7 @@ _click for hours, address, parking, etc._
 - [Koret’s Children’s Quarter](https://goldengatepark.com/childrens-playground.html) - largest of 3(!) playgrounds in Golden Gate Park; one of the oldest, biggest, and best playgrounds in SF.
 - [Presidio Heights playground](http://sfrecpark.org/destination/presidio-heights-playground/) - small but cool
 - [Randall Museum](https://www.randallmuseum.org/) craft classes - The Mission (under renovation)
+- [Bay Area Discovery Museum](https://bayareadiscoverymuseum.org) - technically outside of SF but close enough
 - plus [SF Parks + Rec](https://sfreconline.org/Start/Start.asp) has an amazing list of camps + activities
 
 ## Play Spaces
